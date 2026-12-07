@@ -1006,8 +1006,6 @@ const char *const languages[][2] = {
     {"keyboard.", "键盘"},
     // fsm_msg_common.h fsm_msg_common.h
     {"know what you are", "清楚你的"},
-    // trezor.c
-    {"lock your Trezor?", "锁定设备"},
     // ethereum.c ethereum.c
     {"message", "消息"},
     {"message?", "消息吗?"},
