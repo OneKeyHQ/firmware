@@ -998,8 +998,6 @@ const char *languages[][2] = {
     {"Unknown message", ""},
     // layout2.c
     {"Unknown transaction", ""},
-    // bl_check.c bl_check.c
-    {"Unplug your Trezor", ""},
     {"Unrecognized", "未被识别"},
     // config.c
     {"Unsupported curve", ""},
@@ -1118,8 +1116,6 @@ const char *languages[][2] = {
     {"addres space is full", ""},
     // layout2.c
     {"after ", ""},
-    // recovery.c reset.c
-    {"agree to trezor.io/tos", " "},
     // u2f.c
     {"already registered", "已在该应用程序"},
     // recovery.c
@@ -1228,8 +1224,6 @@ const char *languages[][2] = {
     {"keyboard.", "键盘"},
     // fsm_msg_common.h fsm_msg_common.h
     {"know what you are", "清楚你的"},
-    // trezor.c
-    {"lock your Trezor?", "锁定设备"},
     // ethereum.c ethereum.c
     {"message", "消息"},
     // layout2.c

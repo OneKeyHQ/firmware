@@ -89,9 +89,8 @@ void check_lock_screen(void) {
   // button held for long enough (5 seconds)
   if ((layoutLast == layoutHomescreen || layoutLast == layoutBusyscreen) &&
       button.NoDown >= 114000 * 5) {
-    layoutDialogAdapter(&bmp_icon_question, _("Cancel"), _("Lock Device"), NULL,
-                        _("Do you really want to"), _("lock your Trezor?"),
-                        NULL, NULL, NULL, NULL);
+    layoutDialogAdapter(&bmp_icon_question, _("Cancel"), _("Confirm"), NULL,
+                        _("Lock Device"), NULL, NULL, NULL, NULL, NULL);
 
     // wait until NoButton is released
     usbTiny(1);
