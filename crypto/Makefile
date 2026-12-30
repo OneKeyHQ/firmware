@@ -145,6 +145,14 @@ tests/test_check.o: tests/test_check_cardano.h tests/test_check_monero.h tests/t
 tests/test_check: tests/test_check.o $(OBJS)
 	$(CC) $(CFLAGS) tests/test_check.o $(OBJS) $(TESTLIBS) -o tests/test_check
 
+# Only the signing code, so that it builds without check, OpenSSL or submodules.
+NONCE_TEST_SRCS  = ecdsa.c bignum.c curves.c secp256k1.c nist256p1.c rfc6979.c hmac_drbg.c hmac.c
+NONCE_TEST_SRCS += rand.c memzero.c address.c base58.c hasher.c sha2.c sha3.c ripemd160.c
+NONCE_TEST_SRCS += blake256.c blake2b.c blake2s.c groestl.c
+
+tests/test_ecdsa_nonce: tests/test_ecdsa_nonce.c $(NONCE_TEST_SRCS)
+	$(CC) $(CFLAGS) $^ -o $@
+
 tests/test_speed: tests/test_speed.o $(OBJS)
 	$(CC) $(CFLAGS) tests/test_speed.o $(OBJS) -o tests/test_speed
 
@@ -179,7 +187,7 @@ secp256k1-zkp.o:
 
 clean:
 	rm -f *.o aes/*.o chacha20poly1305/*.o ed25519-donna/*.o monero/*.o
-	rm -f tests/*.o tests/test_check tests/test_speed tests/test_openssl tests/libtrezor-crypto.so tests/aestst
+	rm -f tests/*.o tests/test_check tests/test_ecdsa_nonce tests/test_speed tests/test_openssl tests/libtrezor-crypto.so tests/aestst
 	rm -f tools/*.o tools/xpubaddrgen tools/mktable tools/bip39bruteforce
 	rm -f fuzzer/*.o fuzzer/fuzzer
 	rm -f secp256k1-zkp.o precomputed_ecmult.o precomputed_ecmult_gen.o
