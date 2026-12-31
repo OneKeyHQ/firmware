@@ -2,9 +2,11 @@
 
 This bug bounty program covers code within the OneKey repositories that directly impacts the security of OneKey products and users.
 
-All vulnerability reports must be submitted through one of the following channels:
-1. **Private disclosure**: Send an email to [security@onekey.so](mailto:[security@onekey.so]) — recommended for high-severity vulnerabilities. Private submissions remain fully eligible for bounties.
-2. **BugRap Platform**: Submit through our official page on [BugRap](https://bugrap.io/bounties/OneKey).
+Report vulnerabilities privately by email to [security@onekey.so](mailto:security@onekey.so). Email reports are reviewed and are eligible for bounties under this program. Please do not open public issues or pull requests for security reports.
+
+BugRap no longer accepts new submissions. If you have an unresolved BugRap report, email us its report ID.
+
+Use the same address for security leads such as ongoing attacks or phishing campaigns. Leads are not covered by the bounty tables below; OneKey may reward valuable intelligence at its discretion.
 
 ## Scope
 
@@ -269,7 +271,7 @@ OneKey tracks submission quality history per researcher. A consistent track reco
 OneKey will not pursue legal action against researchers who:
 - Act in good faith and comply with this program's rules
 - Avoid privacy violations, data destruction, and service disruption
-- Report vulnerabilities through the designated channels
+- Report vulnerabilities by email to security@onekey.so
 - Do not publicly disclose vulnerabilities prior to OneKey's confirmation of remediation
 
 This safe harbor does not extend to activities that violate applicable law or that cause harm to OneKey, its users, or third parties.
