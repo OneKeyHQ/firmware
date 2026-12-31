@@ -28,7 +28,7 @@ Welcome to the Onekey Firmware repository. This repository is so called _monorep
 ## Security vulnerability disclosure
 
 - Please read [Bug Bunty Rules](https://github.com/OneKeyHQ/app-monorepo/blob/onekey/docs/BUG_RULES.md), we have detailed the exact plan in this article.
-- Please report suspected security vulnerabilities in private to dev@onekey.so
+- Please report suspected security vulnerabilities in private to security@onekey.so
 - Please do NOT create publicly viewable issues for suspected security vulnerabilities.
 - As an open source project, although we are not yet profitable, we try to give some rewards to white hat hackers who disclose vulnerabilities to us in a timely manner.
 
